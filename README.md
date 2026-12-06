@@ -1,4 +1,4 @@
-<h1 align="center">Personal Portfolio - Shaurya Pandey</h1>
+<h1 align="center">Portfolio - Shaurya Pandey</h1>
 My portfolio site, built with plain HTML, CSS and JavaScript. No framework, no build step — just the browser, a space theme and a lot of tinkering.
 <p align="center">
 <img width="1911" height="902" alt="Screenshot 2026-08-07 181911" src="https://github.com/user-attachments/assets/8d81309e-621a-4bd9-8953-fc61c94ab915" />
